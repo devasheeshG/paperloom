@@ -80,5 +80,3 @@ The current interface is built around a quiet paper-toned workspace, a focused c
 ![Paperloom citation graph on desktop](docs/screenshots/workspace-desktop.png)
 
 ![Paperloom layout settings](docs/screenshots/layout-settings-desktop.png)
-
-![Paperloom citation graph on mobile](docs/screenshots/workspace-mobile.png)
