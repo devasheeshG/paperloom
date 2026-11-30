@@ -1,0 +1,47 @@
+.admin-create-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) auto;
+  gap: 12px;
+  align-items: end;
+  margin: 8px 0 22px;
+}
+.admin-create-form label { display: grid; gap: 6px; font-size: 13px; font-weight: 650; }
+.admin-create-form input, .admin-create-form select {
+  width: 100%;
+  height: 40px;
+  border: 1px solid var(--line, #ccdedb);
+  border-radius: 8px;
+  background: white;
+  padding: 0 9px;
+}
+.admin-create-form .button { min-height: 40px; white-space: nowrap; }
+.admin-user-list, .share-list { border-top: 1px solid var(--line, #ccdedb); }
+.admin-user-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line, #ccdedb);
+}
+.admin-user-row strong { display: block; font-size: 14px; }
+.admin-user-row small, .muted-copy { display: block; color: var(--muted, #556a68); font-size: 13px; }
+.success-message {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #235844;
+  background: #edf8f2;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+.project-open-button { background: none; border: 0; padding: 0; text-align: left; }
+.project-open-button:hover strong { text-decoration: underline; }
+.library-create { margin-top: 18px; }
+@media (max-width: 600px) {
+  .admin-create-form { grid-template-columns: 1fr; }
+  .admin-create-form .button { justify-content: center; }
+}
